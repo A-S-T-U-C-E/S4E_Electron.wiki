@@ -1,0 +1,1 @@
+add argument when launching exe
